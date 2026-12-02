@@ -2,6 +2,8 @@
 
 This repository contains a preliminary paper that analyzes the carriers of meaning in Large Language Models, as well as code to tokenize various text sources using different tokenization models from the `tiktoken` library and visualize the results using `seaborn`.
 
+The majority of code in this repository was created using Cursor AI assisted programming
+
 ## Overview
 
 The project tokenizes six different text sources:
