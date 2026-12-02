@@ -1,6 +1,6 @@
 # Vector Representers Code
 
-This repository contains code to tokenize various text sources using different tokenization models from the `tiktoken` library and visualize the results using `seaborn`.
+This repository contains a preliminary paper that analyzes the carriers of meaning in Large Language Models, as well as code to tokenize various text sources using different tokenization models from the `tiktoken` library and visualize the results using `seaborn`.
 
 ## Overview
 
